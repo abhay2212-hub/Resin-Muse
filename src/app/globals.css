@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: var(--font-playfair), serif;
+  --font-cormorant: var(--font-cormorant), serif;
+  --font-sans: var(--font-inter), sans-serif;
+  --font-poppins: var(--font-poppins), sans-serif;
+
+  --color-bg-primary: #FDF3F5;
+  --color-bg-secondary: #F6E3E6;
+  --color-accent-pink: #F2D6E3;
+  --color-accent-lavender: #DCC8F3;
+  --color-brand-mauve: #8B6B74;
+  --color-brand-gold: #D4AF37;
+  --color-text-dark: #2D2A2A;
+}
+
+:root {
+  --background: #FDF3F5;
+  --foreground: #2D2A2A;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar for Luxury Aesthetic */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FDF3F5;
+}
+::-webkit-scrollbar-thumb {
+  background: #8B6B74/30;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8B6B74/60;
+}
+
+/* Smooth Transitions & Selection Styles */
+::selection {
+  background-color: #F2D6E3;
+  color: #2D2A2A;
+}
+
+/* Luxury Glassmorphism Utilities */
+.glass {
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.glass-dark {
+  background: rgba(45, 42, 42, 0.05);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(45, 42, 42, 0.08);
+}
+
+/* Editorial gradient containers */
+.gradient-blush {
+  background: linear-gradient(135deg, #F2D6E3 0%, #DCC8F3 100%);
+}
+
+.gradient-ivory {
+  background: linear-gradient(135deg, #FDF3F5 0%, #F6E3E6 100%);
+}
+
+/* Hide scrollbar utility */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Floating animation */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: float 6s ease-in-out infinite;
+  animation-delay: 3s;
+}
